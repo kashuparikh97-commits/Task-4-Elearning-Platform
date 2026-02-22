@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    background: #111;
+    color: white;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+}
+
+section {
+    padding: 60px;
+    text-align: center;
+}
+
+.course-card {
+    background: #f4f4f4;
+    padding: 20px;
+    margin: 20px auto;
+    width: 60%;
+    border-radius: 10px;
+}
+
+.course-card a {
+    display: inline-block;
+    margin-top: 10px;
+    background: #00adb5;
+    color: white;
+    padding: 8px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: none;
+    background: #00adb5;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* Progress Bar */
+.progress-bar {
+    width: 60%;
+    height: 25px;
+    background: #ddd;
+    margin: 30px auto;
+    border-radius: 20px;
+}
+
+#progress-fill {
+    height: 100%;
+    width: 0%;
+    background: #00adb5;
+    border-radius: 20px;
+}
+body {
+    background: linear-gradient(to right, #1e3c72, #2a5298);
+    color: white;
+}
+
+.course-card {
+    background: white;
+    color: black;
+    transition: 0.3s;
+}
+
+.course-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+button:hover {
+    background: #008c9e;
+}
+
+.progress-bar {
+    width: 60%;
+    height: 30px;
+    background: white;
+    margin: 30px auto;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#progress-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(to right, #00f260, #0575e6);
+    transition: 0.5s;
+}
